@@ -131,3 +131,7 @@ Bu proje, **modern machine learning** ve **data science** tekniklerinin en geli�
 ---
 
 *Bu çözüm, datathon yarışmasında maksimum performans için tasarlanmıştır. Her yaklaşım, farklı veri özelliklerini ve pattern'leri yakalamaya odaklanır.*
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
